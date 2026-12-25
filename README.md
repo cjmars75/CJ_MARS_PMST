@@ -1,3 +1,5 @@
+<img width="960" height="575" alt="Bildschirmfoto 2026-12-25 um 18 11 54" src="https://github.com/user-attachments/assets/78fe0e81-e292-425f-b44f-c141debdb20f" />
+
 [EN] ENGLISH — RELEASE DESCRIPTION (v3.0.0)
 
 # CJ MARS PMST v3.0.0 — Physical Media Mastering & Stress-Test Suite (Free PRO Edition)
